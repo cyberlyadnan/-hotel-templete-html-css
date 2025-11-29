@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Grand Luxe Hotel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <i class="fas fa-hotel text-amber-600 text-2xl mr-2"></i>
+                    <span class="text-2xl font-bold text-amber-600">Grand Luxe Hotel</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="nav-link text-gray-700 hover:text-amber-600 transition">Home</a>
+                    <a href="about.html" class="nav-link text-gray-700 hover:text-amber-600 transition">About</a>
+                    <a href="rooms.html" class="nav-link text-gray-700 hover:text-amber-600 transition">Rooms</a>
+                    <a href="services.html" class="nav-link text-amber-600 font-semibold">Services</a>
+                    <a href="contact.html" class="nav-link text-gray-700 hover:text-amber-600 transition">Contact</a>
+                </div>
+                <div class="hidden md:flex">
+                    <a href="booking.html" class="px-6 py-2 bg-amber-600 text-white rounded-lg hover:bg-amber-700 transition font-semibold">Book Now</a>
+                </div>
+                <button id="mobileMenuBtn" class="md:hidden text-gray-700">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-3 space-y-3">
+                <a href="index.html" class="block text-gray-700 hover:text-amber-600">Home</a>
+                <a href="about.html" class="block text-gray-700 hover:text-amber-600">About</a>
+                <a href="rooms.html" class="block text-gray-700 hover:text-amber-600">Rooms</a>
+                <a href="services.html" class="block text-amber-600 font-semibold">Services</a>
+                <a href="contact.html" class="block text-gray-700 hover:text-amber-600">Contact</a>
+                <a href="booking.html" class="block px-4 py-2 bg-amber-600 text-white rounded-lg text-center">Book Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-16 bg-gradient-to-br from-amber-50 via-white to-amber-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Our Services</h1>
+                <p class="text-xl text-gray-600">Everything you need for a perfect stay</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Swimming Pool -->
+                <div class="service-card bg-gradient-to-br from-blue-50 to-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-swimming-pool text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Swimming Pool</h3>
+                    <p class="text-gray-600 mb-4">Relax and unwind in our temperature-controlled outdoor swimming pool. Perfect for a refreshing dip or leisurely swim.</p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-blue-600 mr-2"></i>
+                            <span>Temperature-controlled</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-blue-600 mr-2"></i>
+                            <span>Poolside bar service</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-blue-600 mr-2"></i>
+                            <span>Open 6 AM - 10 PM</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Fitness Center -->
+                <div class="service-card bg-gradient-to-br from-red-50 to-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition">
+                    <div class="w-16 h-16 bg-red-600 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-dumbbell text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Fitness Center</h3>
+                    <p class="text-gray-600 mb-4">Stay fit during your stay with our state-of-the-art fitness center equipped with modern exercise equipment.</p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-red-600 mr-2"></i>
+                            <span>24/7 access</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-red-600 mr-2"></i>
+                            <span>Personal trainers available</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-red-600 mr-2"></i>
+                            <span>Cardio & strength equipment</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Spa & Wellness -->
+                <div class="service-card bg-gradient-to-br from-purple-50 to-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition">
+                    <div class="w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-spa text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Spa & Wellness</h3>
+                    <p class="text-gray-600 mb-4">Rejuvenate your mind and body with our luxurious spa treatments and wellness programs.</p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-purple-600 mr-2"></i>
+                            <span>Massage therapies</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-purple-600 mr-2"></i>
+                            <span>Facial treatments</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-purple-600 mr-2"></i>
+                            <span>Wellness consultations</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Fine Dining -->
+                <div class="service-card bg-gradient-to-br from-amber-50 to-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition">
+                    <div class="w-16 h-16 bg-amber-600 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-utensils text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Fine Dining</h3>
+                    <p class="text-gray-600 mb-4">Savor exquisite cuisine at our award-winning restaurants featuring international and local delicacies.</p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-amber-600 mr-2"></i>
+                            <span>Multi-cuisine restaurants</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-amber-600 mr-2"></i>
+                            <span>24/7 room service</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-amber-600 mr-2"></i>
+                            <span>Private dining options</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Business Center -->
+                <div class="service-card bg-gradient-to-br from-green-50 to-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition">
+                    <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-briefcase text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Business Center</h3>
+                    <p class="text-gray-600 mb-4">Fully equipped business center with meeting rooms, conference facilities, and business support services.</p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-600 mr-2"></i>
+                            <span>Meeting rooms</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-600 mr-2"></i>
+                            <span>High-speed internet</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-green-600 mr-2"></i>
+                            <span>Printing & copying</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Valet Parking -->
+                <div class="service-card bg-gradient-to-br from-cyan-50 to-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition">
+                    <div class="w-16 h-16 bg-cyan-600 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-car text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Valet Parking</h3>
+                    <p class="text-gray-600 mb-4">Secure and convenient valet parking services available 24/7 for all guests.</p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-cyan-600 mr-2"></i>
+                            <span>24/7 service</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-cyan-600 mr-2"></i>
+                            <span>Secure parking</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-cyan-600 mr-2"></i>
+                            <span>Complimentary for guests</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Concierge Service -->
+                <div class="service-card bg-gradient-to-br from-indigo-50 to-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition">
+                    <div class="w-16 h-16 bg-indigo-600 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-concierge-bell text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Concierge Service</h3>
+                    <p class="text-gray-600 mb-4">24/7 concierge service to assist with travel arrangements, restaurant reservations, and local recommendations.</p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-indigo-600 mr-2"></i>
+                            <span>Travel assistance</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-indigo-600 mr-2"></i>
+                            <span>Restaurant bookings</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-indigo-600 mr-2"></i>
+                            <span>Local recommendations</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Laundry Service -->
+                <div class="service-card bg-gradient-to-br from-pink-50 to-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition">
+                    <div class="w-16 h-16 bg-pink-600 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-tshirt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Laundry Service</h3>
+                    <p class="text-gray-600 mb-4">Professional laundry and dry-cleaning services with same-day or next-day delivery options.</p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-pink-600 mr-2"></i>
+                            <span>Same-day service</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-pink-600 mr-2"></i>
+                            <span>Dry cleaning</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-pink-600 mr-2"></i>
+                            <span>Express service available</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- WiFi & Internet -->
+                <div class="service-card bg-gradient-to-br from-teal-50 to-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition">
+                    <div class="w-16 h-16 bg-teal-600 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-wifi text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">High-Speed WiFi</h3>
+                    <p class="text-gray-600 mb-4">Complimentary high-speed internet access throughout the hotel for all your connectivity needs.</p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-teal-600 mr-2"></i>
+                            <span>Free for all guests</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-teal-600 mr-2"></i>
+                            <span>High-speed connection</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-teal-600 mr-2"></i>
+                            <span>Hotel-wide coverage</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-hotel text-amber-400 text-2xl mr-2"></i>
+                        <span class="text-2xl font-bold">Grand Luxe Hotel</span>
+                    </div>
+                    <p class="text-gray-400">Experience luxury and comfort like never before. Your perfect stay awaits.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+                        <li><a href="about.html" class="hover:text-white transition">About Us</a></li>
+                        <li><a href="rooms.html" class="hover:text-white transition">Rooms</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">Services</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-phone mr-2"></i>+91 123-456-7890</li>
+                        <li><i class="fas fa-envelope mr-2"></i>info@grandluxehotel.com</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>123 Luxury Street, City</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-amber-600 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-amber-600 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-amber-600 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-amber-600 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Grand Luxe Hotel. All rights reserved. | <a href="#" class="hover:text-white">Privacy Policy</a> | <a href="#" class="hover:text-white">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
+
